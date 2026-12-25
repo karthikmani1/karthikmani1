@@ -35,12 +35,13 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 ### 🛠️ Tech Stack
 
 #### Languages & Core Android
-![Kotlin](https://kotlinlang.org/)
-![Java](https://www.java.com/en/)
-![TypeScript](https://www.typescriptlang.org/)
-![Android](https://developer.android.com/develop)
-![Jetpack Compose](https://developer.android.com/develop/ui/compose/documentation)
-![XML](https://developer.android.com/reference/android/util/Xml)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/en/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Android](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/develop)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/develop/ui/compose/documentation)
+[![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)](https://developer.android.com/reference/android/util/Xml)
+
 
 #### Libraries & Frameworks
 ![Coroutines](https://img.shields.io/badge/Coroutines_%26_Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
