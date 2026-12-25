@@ -169,11 +169,6 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 > **Bachelor of Engineering in Computer Science** (2013 – 2017)  
 > Akshaya College of Engineering & Technology · Coimbatore, Tamil Nadu, India
 
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=karthikmani1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
 ---
 
 ### 📫 Let's Connect
