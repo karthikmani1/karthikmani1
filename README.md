@@ -165,17 +165,10 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 
 ### 🎓 Education
 
-<details open>
-<summary><b>🎓 Akshaya College of Engineering & Technology — B.E., Computer Science &nbsp;|&nbsp; 2013 – 2017 &nbsp;|&nbsp; Coimbatore, Tamil Nadu, India</b></summary>
-<br>
-
-> ![Degree](https://img.shields.io/badge/Bachelor_of_Engineering-00599C?style=flat-square)
-> ![Major](https://img.shields.io/badge/Computer_Science-3DDC84?style=flat-square)
-> ![Duration](https://img.shields.io/badge/2013_--_2017-1B1F23?style=flat-square)
-
-- 📚 Graduated with a **Bachelor of Engineering in Computer Science** from Akshaya College of Engineering & Technology, Coimbatore.
-
-</details>
+> **Bachelor of Engineering in Computer Science** (2013 – 2017)  
+> Akshaya College of Engineering & Technology · Coimbatore, Tamil Nadu, India
+>
+> 🌐 **Languages:** English (Professional) · Tamil (Native)
 
 
 ### 📊 GitHub Stats
