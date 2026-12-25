@@ -182,4 +182,9 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 - **LinkedIn:** [linkedin.com/in/karthikmani-s](https://www.linkedin.com/in/karthikmani-s)
 - **Location:** Coimbatore, Tamil Nadu, India
 
+<div align="center">
+  <sub>Thanks for visiting! Always open to discussing Android architecture & leadership.</sub>
+</div>
+
+
 
