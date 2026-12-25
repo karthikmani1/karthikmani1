@@ -16,35 +16,31 @@
   </a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=karthikmani1&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
-
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** designing, building, and scaling secure mobile applications across **banking, fintech, healthcare, and marketplace** domains. Based in **Coimbatore, Tamil Nadu, India**, I currently lead mobile delivery at **Servosys Solutions**, powering loan-sourcing and account opening platforms that process **5,000+ applications daily**.
+I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** designing, building, and scaling secure mobile applications across **banking, fintech, healthcare, and marketplace** domains. Based in **Coimbatore, Tamil Nadu, India**, I currently lead mobile delivery at **Servosys Solutions**, powering loan-sourcing and account-opening platforms that process **5,000+ applications daily**.
 
-- 🏦 **Domain Focus:** Regulated Banking Apps, Aadhaar-based eKYC (Face & Fingerprint), AEPS, Loan Origination Systems
+- 🏦 **Domain Focus:** Banking and Fintech Apps, Loan Origination Systems
 - 🔐 **Security Engineering:** VAPT Remediation, Free-RASP Runtime Protection, SSL Pinning, SQLCipher, Libsodium API Encryption
 - 🏗️ **Architecture:** MVVM, MVI, Clean Architecture, Multi-module Android Projects, SOLID Principles
 - 🤝 **Leadership:** Cross-functional team management (Android, Web, QA, Production Support), Release Train Ownership & Mentoring
-- 💼 **Bonus Hat:** 6 months of Business Analyst experience translating BRDs into FSDs
+- 💼 **Bonus Hat:** 6 months of Business Analyst experience gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
 
 ---
 
 ### 🛠️ Tech Stack
 
 #### Languages & Core Android
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Android](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
+![Kotlin](https://kotlinlang.org/)
+![Java](https://www.java.com/en/)
+![TypeScript](https://www.typescriptlang.org/)
+![Android](https://developer.android.com/develop)
+![Jetpack Compose](https://developer.android.com/develop/ui/compose/documentation)
+![XML](https://developer.android.com/reference/android/util/Xml)
 
 #### Libraries & Frameworks
 ![Coroutines](https://img.shields.io/badge/Coroutines_%26_Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
