@@ -121,6 +121,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 > ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 > ![MVVM](https://img.shields.io/badge/MVVM-0078D4?style=flat-square)
 > ![Play Store](https://img.shields.io/badge/Play_Console-414141?style=flat-square&logo=googleplay&logoColor=white)
+> ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 - 🚀 Delivered end-to-end feature development, bug fixes, and Play Store releases for Android applications in Kotlin and Java.
 - 🏗️ Designed and developed a reusable Android base application using **MVVM architecture**, providing a scalable foundation for marketplace and healthcare platforms.
@@ -138,6 +139,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 > ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 > ![Ionic 4](https://img.shields.io/badge/Ionic_4-3880FF?style=flat-square&logo=ionic&logoColor=white)
 > ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+> ![Play Store](https://img.shields.io/badge/Play_Console-414141?style=flat-square&logo=googleplay&logoColor=white)
 
 - 📱 Built native Android applications using Java and cross-platform Android/iOS applications using **Ionic 4** with TypeScript.
 - 🤝 Collaborated with UI/UX designers to translate Figma designs into responsive, user-friendly mobile screens.
@@ -154,7 +156,6 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 > ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 > ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 > ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-> ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 - 💻 Developed and maintained native Android applications in Java working with Activities, Fragments, **SQLite** persistence, **Firebase** integration, and REST API consumption.
 
