@@ -26,7 +26,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 
 - 🏦 **Domain Focus:** Banking and Fintech Apps, Loan Origination Systems
 - 🤝 **Leadership:** Cross-functional team management (Android, Web, QA, Production Support), Release Train Ownership & Mentoring
-- 💼 **Bonus Hat:** 6 months of Business Analyst experience gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
+- 💼 **Bonus:** 6 months of Business Analyst experience gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
 
 ---
 
@@ -50,7 +50,6 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![RxJava](https://img.shields.io/badge/RxJava-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google_Maps_SDK-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
-![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 #### Security & Payments
 ![FreeRASP](https://img.shields.io/badge/Free--RASP-1B1F23?style=flat-square&logo=shield&logoColor=white)
@@ -60,6 +59,12 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)
 ![Midtrans](https://img.shields.io/badge/Midtrans-002855?style=flat-square)
+
+#### Architecture & Design Patterns
+[![MVVM](https://img.shields.io/badge/MVVM-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/topic/architecture)
+[![MVI](https://img.shields.io/badge/MVI-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://developer.android.com/topic/architecture/ui-layer)
+[![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00599C?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://developer.android.com/topic/architecture/domain-layer)
+
 
 #### Tools & Platforms
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
@@ -78,18 +83,83 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 | :--- | :--- | :--- | :--- |
 | **MBank** | Microfinance Loan Sourcing | Kotlin, Java, Multi-module, MVVM, Retrofit, SQLite, Free-RASP | Processes **5,000+ daily applications** across MF, MSME, FIG, APY & CKYC with offline-first sync, Aadhaar eKYC, Credit Bureau & AML checks. |
 | **CASA** | Account Opening Platform | Kotlin, Java, MVVM, Retrofit, SQLite | Serves **2,000+ bank staff** with end-to-end onboarding, AEPS, Aadhaar Seeding, DMS uploads & FD/RD deposit flows. |
-| **Truely Sell** | Multi-Service Marketplace | Kotlin, MVVM, Hilt, Retrofit, Firebase, Libsodium | Dual-role booking platform with location discovery, wallet/online/offline payments, and E2E encrypted API & chat. |
+| **Truely Sell** | Multi-Service Marketplace | Kotlin, MVVM, Hilt, Retrofit, Firebase, Libsodium | Customer/provider booking marketplace with location-aware discovery, hybrid payment workflows (wallet, online, offline), and Libsodium-encrypted API & chat. |
 | **Doccure** | Healthcare & Teleconsultation | Kotlin, Retrofit, Firebase, Libsodium, OpenTok | Connects doctors, patients, labs & pharmacies with prepaid audio/video consultations and encrypted medical data. |
 | **Assist** | Roadside Assistance | Kotlin, MVVM, Retrofit, Google Maps SDK | Real-time location-based shop discovery, service booking, and live provider tracking on Google Maps. |
 
 ---
 
-### 💼 Experience Timeline
+### 💼 Work Experience
 
-- **Senior Android Developer / Tech Lead** @ **Servosys Solutions** *(Dec 2023 – Present)*
-- **Senior Android Developer** @ **Dreams Technologies** *(Jun 2021 – Nov 2023)*
-- **Android Developer** @ **Byval Technologies** *(Aug 2018 – Apr 2021)*
-- **Junior Android Developer** @ **Zettastack Systems Pvt Ltd** *(Jun 2017 – Jul 2018)*
+<details open>
+<summary><b>🏦 Servosys Solutions — Senior Android Developer / Tech Lead &nbsp;|&nbsp; Dec 2023 – Present &nbsp;|&nbsp; Thrissur, Kerala, India</b></summary>
+<br>
+
+> ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+> ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+> ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+> ![MVVM](https://img.shields.io/badge/MVVM-0078D4?style=flat-square)
+> ![Multi-module](https://img.shields.io/badge/Multi--module-1B1F23?style=flat-square)
+> ![FreeRASP](https://img.shields.io/badge/Free--RASP-0F766E?style=flat-square)
+
+- 🏦 Lead application delivery for two banking platforms — **MBank** (microfinance loan sourcing) and **CASA** (account opening) — supporting **5,000+ loan applications processed daily** across MF, MSME, and FIG products.
+- 🤝 Lead a cross-functional team running daily Scrum, sprint planning, and estimation while acting as the technical escalation point for production incidents.
+- 🚀 Own the Android release train: scope change requests into monthly/bi-monthly releases, coordinate UAT with the BA and bank stakeholders, and manage hotfixes and permanent fixes.
+- 🔐 Lead security hardening for regulated banking apps by addressing **VAPT findings**, implementing **Free-RASP** runtime protection, and enforcing secure storage, network security, and anti-tampering standards.
+- 🛠️ Mentor Android developers, maintain crash-free production apps through code reviews, and run root-cause analysis with the production support team.
+
+</details>
+
+<br>
+
+<details open>
+<summary><b>🏢 Dreams Technologies — Senior Android Developer &nbsp;|&nbsp; Jun 2021 – Nov 2023 &nbsp;|&nbsp; Coimbatore, Tamil Nadu, India</b></summary>
+<br>
+
+> ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+> ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+> ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+> ![MVVM](https://img.shields.io/badge/MVVM-0078D4?style=flat-square)
+> ![Play Store](https://img.shields.io/badge/Play_Console-414141?style=flat-square&logo=googleplay&logoColor=white)
+
+- 🚀 Delivered end-to-end feature development, bug fixes, and Play Store releases for Android applications in Kotlin and Java.
+- 🏗️ Designed and developed a reusable Android base application using **MVVM architecture**, providing a scalable foundation for marketplace and healthcare platforms.
+- 🔄 Migrated and maintained the company's internal base application, establishing reusable modules adopted across subsequent client projects.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>📱 Byval Technologies — Android Developer &nbsp;|&nbsp; Aug 2018 – Apr 2021 &nbsp;|&nbsp; Coimbatore, Tamil Nadu, India</b></summary>
+<br>
+
+> ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+> ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+> ![Ionic 4](https://img.shields.io/badge/Ionic_4-3880FF?style=flat-square&logo=ionic&logoColor=white)
+> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+- 📱 Built native Android applications using Java and cross-platform Android/iOS applications using **Ionic 4** with TypeScript.
+- 🤝 Collaborated with UI/UX designers to translate Figma designs into responsive, user-friendly mobile screens.
+- 📐 Implemented responsive layouts supporting a wide range of screen sizes, densities, and Android API levels.
+
+</details>
+
+<br>
+
+<details>
+<summary><b>💻 Zettastack Systems Pvt Ltd — Junior Android Developer &nbsp;|&nbsp; Jun 2017 – Jul 2018 &nbsp;|&nbsp; Coimbatore, Tamil Nadu, India</b></summary>
+<br>
+
+> ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+> ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+> ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+> ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+- 💻 Developed and maintained native Android applications in Java working with Activities, Fragments, **SQLite** persistence, **Firebase** integration, and REST API consumption.
+
+</details>
+
 
 ---
 
