@@ -122,6 +122,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 > ![MVVM](https://img.shields.io/badge/MVVM-0078D4?style=flat-square)
 > ![Play Store](https://img.shields.io/badge/Play_Console-414141?style=flat-square&logo=googleplay&logoColor=white)
 > ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+> ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
 - 🚀 Delivered end-to-end feature development, bug fixes, and Play Store releases for Android applications in Kotlin and Java.
 - 🏗️ Designed and developed a reusable Android base application using **MVVM architecture**, providing a scalable foundation for marketplace and healthcare platforms.
@@ -167,16 +168,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 
 > **Bachelor of Engineering in Computer Science** (2013 – 2017)  
 > Akshaya College of Engineering & Technology · Coimbatore, Tamil Nadu, India
->
-> 🌐 **Languages:** English (Professional) · Tamil (Native)
 
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karthikmani1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Karthikmani's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikmani1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=karthikmani1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -190,6 +182,4 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** de
 - **LinkedIn:** [linkedin.com/in/karthikmani-s](https://www.linkedin.com/in/karthikmani-s)
 - **Location:** Coimbatore, Tamil Nadu, India
 
-<div align="center">
-  <sub>Built with ❤️ and Kotlin</sub>
-</div>
+
