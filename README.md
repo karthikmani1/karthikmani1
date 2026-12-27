@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-![S.Karthikmani Header](https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&section=header&reversal=false&text=S.Karthikmani&textBg=false&fontSize=45&fontAlign=50&fontAlignY=38&rotate=0&strokeWidth=0&desc=Senior+Android+Lead+%7C+Kotlin+%E2%80%A2+Jetpack+Compose+%7C+Banking+%7C+9%2B+Yrs+Experience&descSize=18&descAlign=50&descAlignY=62)
+![S.Karthikmani Header](https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&section=header&reversal=false&text=S.Karthikmani&textBg=false&fontSize=45&fontAlign=50&fontAlignY=38&rotate=0&strokeWidth=0&desc=Senior+Android+Lead+%7C+Kotlin+and+FinTech+%E2%80%A2+Jetpack+Compose+%7C+Banking+%7C+9%2B+Yrs+Experience&descSize=18&descAlign=50&descAlignY=62)
 
 
 <p>
@@ -19,7 +19,7 @@
 
 I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** in designing, building, and scaling secure mobile applications across **banking, fintech, healthcare, and marketplace** domains. Based in **Coimbatore, Tamil Nadu, India**, I currently lead mobile delivery at **Servosys Solutions**, powering loan-sourcing and account-opening platforms that process **5,000+ applications daily**.
 
-- 🏦 **Domain Focus:** Banking and Fintech Apps, Loan Origination Systems
+- 🏦 **Domain Focus:** Banking & FinTech (Loan Origination Systems), Healthcare Apps, and Location/Tracking-Based Applications.
 - 🤝 **Leadership:** Leading cross-functional teams (Android, Web, QA, Production Support), Release Train Ownership, and mentoring junior developers.
 - 💼 **Bonus:** 6 months of experience as a Business Analyst, gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
 
