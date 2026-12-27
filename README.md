@@ -17,11 +17,11 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** designing, building, and scaling secure mobile applications across **banking, fintech, healthcare, and marketplace** domains. Based in **Coimbatore, Tamil Nadu, India**, I currently lead mobile delivery at **Servosys Solutions**, powering loan-sourcing and account-opening platforms that process **5,000+ applications daily**.
+I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** in designing, building, and scaling secure mobile applications across **banking, fintech, healthcare, and marketplace** domains. Based in **Coimbatore, Tamil Nadu, India**, I currently lead mobile delivery at **Servosys Solutions**, powering loan-sourcing and account-opening platforms that process **5,000+ applications daily**.
 
 - 🏦 **Domain Focus:** Banking and Fintech Apps, Loan Origination Systems
-- 🤝 **Leadership:** Cross-functional team management (Android, Web, QA, Production Support), Release Train Ownership & Mentoring
-- 💼 **Bonus:** 6 months of Business Analyst experience gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
+- 🤝 **Leadership:** Leading cross-functional teams (Android, Web, QA, Production Support), Release Train Ownership, and mentoring junior developers.
+- 💼 **Bonus:** 6 months of experience as a Business Analyst, gathering client requirements, analyzing bank Business Requirements Documents (BRDs), and authoring Functional Specification Documents (FSDs) for engineering teams.
 
 ---
 
