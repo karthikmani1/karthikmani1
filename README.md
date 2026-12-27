@@ -28,12 +28,12 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** in
 ### 🛠️ Tech Stack
 
 #### Languages & Core Android
+[![Android](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/develop)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/en/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Android](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/develop)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/develop/ui/compose/documentation)
 [![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)](https://developer.android.com/reference/android/util/Xml)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 
 #### Libraries & Frameworks
@@ -43,21 +43,25 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** in
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![Room](https://img.shields.io/badge/Room_%26_SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![RxJava](https://img.shields.io/badge/RxJava-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google_Maps_SDK-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
 
-#### Security & Payments
+#### Security & Obfuscation
 ![FreeRASP](https://img.shields.io/badge/Free--RASP-1B1F23?style=flat-square&logo=shield&logoColor=white)
 ![SQLCipher](https://img.shields.io/badge/SQLCipher-00599C?style=flat-square&logo=lock&logoColor=white)
 ![Libsodium](https://img.shields.io/badge/Libsodium-0F766E?style=flat-square&logo=keycdn&logoColor=white)
+![SSL Pinning](https://img.shields.io/badge/SSL_Pinning-2E7D32?style=flat-square&logo=letsencrypt&logoColor=white)
+![ProGuard / R8](https://img.shields.io/badge/ProGuard_%2F_R8-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+#### Payments
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)
 ![Midtrans](https://img.shields.io/badge/Midtrans-002855?style=flat-square)
 
+
 #### Architecture & Design Patterns
 [![MVVM](https://img.shields.io/badge/MVVM-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/topic/architecture)
-[![MVI](https://img.shields.io/badge/MVI-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://developer.android.com/topic/architecture/ui-layer)
+[![MVI](https://img.shields.io/badge/MVI-7F52FF?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://developer.android.com/topic/architecture/ui-layer)
 [![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00599C?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://developer.android.com/topic/architecture/domain-layer)
 
 
@@ -107,7 +111,7 @@ I'm a **Senior Android Engineer & Tech Lead** with **9+ years of experience** in
 
 <br>
 
-<details open>
+<details>
 <summary><b>🏢 Dreams Technologies — Senior Android Developer &nbsp;|&nbsp; Jun 2021 – Nov 2023 &nbsp;|&nbsp; Coimbatore, Tamil Nadu, India</b></summary>
 <br>
 
